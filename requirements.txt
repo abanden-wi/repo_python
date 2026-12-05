@@ -1,0 +1,3 @@
+streamlit==1.67.0
+Markdown==3.11.4
+Pygments==2.21.0
